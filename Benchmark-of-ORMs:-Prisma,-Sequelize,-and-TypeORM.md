@@ -31,6 +31,21 @@ Documentation | Well-documented and actively maintained | Documentation can be c
 </html>
 
 <html><body>
+<!--StartFragment--><h3><strong>3. Flexibility</strong></h3>
+
+Criteria | Prisma | Sequelize | TypeORM
+-- | -- | -- | --
+Database Support | PostgreSQL, MySQL, SQLite, MongoDB | PostgreSQL, MySQL, SQLite, etc. | PostgreSQL, MySQL, SQLite, etc.
+Dynamic Queries | Intuitive, model-oriented API | More complex to write | Manual and customizable
+Complex Relationships | Excellent handling | Challenging for advanced relationships | Decent
+
+
+<hr>
+<!-- notionvc: ccae7d38-82fa-45d8-b653-bd5240ac883b --><!--EndFragment-->
+</body>
+</html>
+
+<html><body>
 <!--StartFragment--><h3><strong>4. Ecosystem and Support</strong></h3>
 
 Criteria | Prisma | Sequelize | TypeORM
