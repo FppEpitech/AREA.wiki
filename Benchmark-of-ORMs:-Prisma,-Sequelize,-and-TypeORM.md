@@ -59,3 +59,25 @@ TypeScript Support | Fully integrated and optimized | Limited | Good
 <!-- notionvc: 1ff40bc3-a938-4d76-a630-12d3e0412a9a --><!--EndFragment-->
 </body>
 </html>
+
+<html><body>
+<!--StartFragment--><h3><strong>5. Migration and Scalability</strong></h3>
+
+Criteria | Prisma | Sequelize | TypeORM
+-- | -- | -- | --
+Migration Management | Automatic with Prisma Migrate | Manual or through external tools | Requires careful configuration
+Scalability | Excellent for growing projects | More complex with heavy relationships | Decent but requires adjustments
+
+
+<hr>
+<h2><strong>Conclusion and Choice</strong></h2>
+<p>Based on this comparison, <strong>we choose Prisma</strong> as the ORM for our project for the following reasons:</p>
+<ol>
+<li><strong>Development Speed</strong>: Prisma provides modern tools and native TypeScript integration, ensuring faster development and minimizing errors.</li>
+<li><strong>Performance</strong>: With its Rust-based backend, Prisma generates highly optimized SQL queries, making it ideal for complex database interactions.</li>
+<li><strong>Active Ecosystem</strong>: Its dynamic community and extensive documentation make it a reliable choice for modern applications.</li>
+<li><strong>Migration Management</strong>: Prisma Migrate streamlines schema changes, essential for an evolving project.</li>
+</ol>
+<!-- notionvc: 7adb44b8-89a5-4eed-893e-e4ce3aa72b29 --><!--EndFragment-->
+</body>
+</html>
