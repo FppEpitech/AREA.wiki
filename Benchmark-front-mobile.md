@@ -46,3 +46,4 @@ To conclude this benchmark, we choose React with Capacitor instead of React Nati
 - AREA project is not a mobile first application, it should be hybrid and easy to implement in both platforms
 - Some of members already used Capacitor for different project and want to continue with it
 - React Native with Expo is way better for mobile implementation, but we need to think about web app instead of mobile first
+Finally, after created two Poc (Proof of concept), build Expo on mobile didn't work.
