@@ -9,7 +9,7 @@ SQL Queries | Optimized SQL generation | Sometimes generates heavy queries | Eff
 Execution | High performance, Rust-based backend | Slower for large datasets | Decent but not as optimized as Prisma
 Relation Handling | Very fast and effective | Complex and sometimes slower | Good performance, depending on setup
 
-
+<hr>
 <!-- notionvc: 7f645990-1c47-431e-b46b-a3240bec04eb --><!--EndFragment-->
 </body>
 </html>
