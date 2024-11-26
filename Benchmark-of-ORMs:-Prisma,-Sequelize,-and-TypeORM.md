@@ -19,6 +19,6 @@ Relation Handling | Very fast and effective | Complex and sometimes slower | Goo
 <li><strong>Active Ecosystem</strong>: Its dynamic community and extensive documentation make it a reliable choice for modern applications.</li>
 <li><strong>Migration Management</strong>: Prisma Migrate streamlines schema changes, essential for an evolving project.</li>
 </ol>
-<!-- notionvc: 3022d9e7-ead4-4051-bc21-6b2b221f4c47 --><!--EndFragment-->
+<!-- notionvc: f22492c3-23b7-4a62-8572-4220ba044bbd --><!--EndFragment-->
 </body>
 </html>
