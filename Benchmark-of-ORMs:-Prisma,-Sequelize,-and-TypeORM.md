@@ -11,10 +11,8 @@ Relation Handling | Very fast and effective | Complex and sometimes slower | Goo
 
 <hr>
 <!-- notionvc: 7f645990-1c47-431e-b46b-a3240bec04eb --><!--EndFragment-->
-</body>
-</html>
 
-<html><body>
+
 <!--StartFragment--><h3><strong>2. Development Speed</strong></h3>
 
 Criteria | Prisma | Sequelize | TypeORM
@@ -27,10 +25,7 @@ Documentation | Well-documented and actively maintained | Documentation can be c
 
 <hr>
 <!-- notionvc: d701b177-a6fc-47fb-9d63-9aaf8c203eb1 --><!--EndFragment-->
-</body>
-</html>
 
-<html><body>
 <!--StartFragment--><h3><strong>3. Flexibility</strong></h3>
 
 Criteria | Prisma | Sequelize | TypeORM
@@ -42,10 +37,7 @@ Complex Relationships | Excellent handling | Challenging for advanced relationsh
 
 <hr>
 <!-- notionvc: ccae7d38-82fa-45d8-b653-bd5240ac883b --><!--EndFragment-->
-</body>
-</html>
 
-<html><body>
 <!--StartFragment--><h3><strong>4. Ecosystem and Support</strong></h3>
 
 Criteria | Prisma | Sequelize | TypeORM
@@ -57,10 +49,7 @@ TypeScript Support | Fully integrated and optimized | Limited | Good
 
 <hr>
 <!-- notionvc: 1ff40bc3-a938-4d76-a630-12d3e0412a9a --><!--EndFragment-->
-</body>
-</html>
 
-<html><body>
 <!--StartFragment--><h3><strong>5. Migration and Scalability</strong></h3>
 
 Criteria | Prisma | Sequelize | TypeORM
