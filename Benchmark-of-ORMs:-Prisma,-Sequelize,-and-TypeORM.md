@@ -29,3 +29,18 @@ Documentation | Well-documented and actively maintained | Documentation can be c
 <!-- notionvc: d701b177-a6fc-47fb-9d63-9aaf8c203eb1 --><!--EndFragment-->
 </body>
 </html>
+
+<html><body>
+<!--StartFragment--><h3><strong>4. Ecosystem and Support</strong></h3>
+
+Criteria | Prisma | Sequelize | TypeORM
+-- | -- | -- | --
+Ecosystem and Plugins | Rich, modern, and active | Active but less intuitive | Less active compared to Prisma
+Community | Dynamic and growing community | Older but less active community | Smaller community
+TypeScript Support | Fully integrated and optimized | Limited | Good
+
+
+<hr>
+<!-- notionvc: 1ff40bc3-a938-4d76-a630-12d3e0412a9a --><!--EndFragment-->
+</body>
+</html>
