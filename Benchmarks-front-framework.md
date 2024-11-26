@@ -9,7 +9,8 @@ Size (Kb) | 143 | 97.5 | 58.8
 
 
 <h2>Props and Cons</h2>
-![image](https://github.com/user-attachments/assets/20be9199-9817-4ada-b20e-59709a510c9c)
+
+![image](https://github.com/user-attachments/assets/9b4f419b-6c0e-4aa6-bde5-8277ff5396ed)
 <h3>React</h3>
 <p>ReactJS is an open-source JavaScript library developed by Facebook in 2013. It is widely used for building dynamic and reactive user interfaces, especially for web applications where data changes frequently.</p>
 <h3>Props:</h3>
