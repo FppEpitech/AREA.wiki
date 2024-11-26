@@ -135,7 +135,7 @@ Size (Kb) | 143 | 97.5 | 58.8
 <h2>Conclusion and choice</h2>
 <p>To conclude, our team choose React for the AREA project because all props and cons seems similar for each framework, but React is the most famous one and easier than angular.</p>
 <p>We want a high-performance framework, to easily realize a web first application and a mobile version. Also, three members have already tested React, and other want to learn it.</p>
-<p>In addition to React, we will use TypeScriptX instead of Javascript, because of performances.</p>
+<p>In addition to React, we will use TypeScriptX instead of Javascript, because of performances and functionalities.</p>
 <h3>Sources</h3>
 <p><a href="https://www.ambient-it.net/reactjs-vs-angular-vs-vuejs/">https://www.ambient-it.net/reactjs-vs-angular-vs-vuejs/</a></p>
 <!-- notionvc: 618d7bd7-ca39-4666-a637-099159d98b82 -->
