@@ -34,8 +34,6 @@ creationDate | String |   | The creation date of the token.
 
 
 <hr>
-
-<hr>
 <h3><strong>Plum</strong></h3>
 <p>Represents actions and triggers associated with users.</p>
 
@@ -51,4 +49,73 @@ triggerId | Int |   | Foreign key to the Trigger model.
 
 
 <hr>
-<!-- notionvc: 4df4e81c-4876-44ec-bc30-d0c7a5a8e4d6 -->
+
+<h3><strong>ActionTemplate</strong></h3>
+<p>Defines templates for actions, including logic and value structures.</p>
+
+Field | Type | Attributes | Description
+-- | -- | -- | --
+id | Int | @id, @default(autoincrement()) | Primary key, auto-incremented.
+name | String |   | The name of the action template.
+actFunc | String |   | The function associated with the action.
+valueTemplate | Json |   | JSON template for action values.
+actions | Action[] |   | Related Action records.
+
+
+<hr>
+
+<h3><strong>Action</strong></h3>
+<p>Represents a specific action based on an <code>ActionTemplate</code>.</p>
+
+Field | Type | Attributes | Description
+-- | -- | -- | --
+id | Int | @id, @default(autoincrement()) | Primary key, auto-incremented.
+actionValue | Json |   | JSON value of the action.
+actionTemplate | ActionTemplate | @relation(fields: [actionTemplateId], references: [id]) | Template for the action.
+actionTemplateId | Int |   | Foreign key to the ActionTemplate.
+plums | Plum[] |   | Associated Plum records.
+
+
+<hr>
+
+<h3><strong>TriggerTemplate</strong></h3>
+<p>Defines templates for triggers, including provider and logic.</p>
+
+Field | Type | Attributes | Description
+-- | -- | -- | --
+id | Int | @id, @default(autoincrement()) | Primary key, auto-incremented.
+name | String |   | The name of the trigger template.
+provider | String |   | Trigger's associated provider.
+type | String |   | Type of the trigger.
+trigFunc | String |   | The function invoked by the trigger.
+valueTemplate | Json |   | JSON template for trigger values.
+triggers | Trigger[] |   | Related Trigger records.
+
+
+<hr>
+
+<h3><strong>Trigger</strong></h3>
+<p>Represents a specific trigger based on a <code>TriggerTemplate</code>.</p>
+
+Field | Type | Attributes | Description
+-- | -- | -- | --
+id | Int | @id, @default(autoincrement()) | Primary key, auto-incremented.
+triggerValue | Json |   | JSON value of the trigger.
+triggerTemplate | TriggerTemplate | @relation(fields: [triggerTemplateId], references: [id]) | Template for the trigger.
+triggerTemplateId | Int |   | Foreign key to the TriggerTemplate.
+plums | Plum[] |   | Associated Plum records.
+
+
+<hr>
+
+### **Relations Overview**
+
+- **User ↔ Token**: One user can have multiple tokens.
+- **User ↔ Plum**: One user can have multiple `Plum` records.
+- **Plum ↔ Action & Trigger**: Each `Plum` links an `Action` to a `Trigger`.
+- **Action ↔ ActionTemplate**: Each `Action` is based on an `ActionTemplate`.
+- **Trigger ↔ TriggerTemplate**: Each `Trigger` is based on a `TriggerTemplate`.
+
+---
+
+This schema structures users, authentication, actions, and triggers in a relational database, providing flexibility for building dynamic workflows and integrations.
