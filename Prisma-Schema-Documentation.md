@@ -18,8 +18,6 @@ tokens | Token[] |   | Associated authentication tokens.
 plums | Plum[] |   | Related Plum records.
 
 
-<!-- notionvc: 74b4b284-cccc-4968-b875-9e529bae04f7 -->
-
 <hr>
 <h3><strong>Token</strong></h3>
 <p>Represents authentication tokens for users.</p>
@@ -36,4 +34,21 @@ creationDate | String |   | The creation date of the token.
 
 
 <hr>
-<!-- notionvc: 400d97aa-8634-4ea7-b794-523afaa7ee9c -->
+
+<hr>
+<h3><strong>Plum</strong></h3>
+<p>Represents actions and triggers associated with users.</p>
+
+Field | Type | Attributes | Description
+-- | -- | -- | --
+id | Int | @id, @default(autoincrement()) | Primary key, auto-incremented.
+user | User | @relation(fields: [userId], references: [userId]) | Associated user.
+userId | Int |   | Foreign key to the User model.
+action | Action | @relation(fields: [actionId], references: [id]) | Linked Action.
+actionId | Int |   | Foreign key to the Action model.
+trigger | Trigger | @relation(fields: [triggerId], references: [id]) | Linked Trigger.
+triggerId | Int |   | Foreign key to the Trigger model.
+
+
+<hr>
+<!-- notionvc: 4df4e81c-4876-44ec-bc30-d0c7a5a8e4d6 -->
