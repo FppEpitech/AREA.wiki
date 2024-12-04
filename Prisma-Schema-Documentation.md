@@ -19,3 +19,21 @@ plums | Plum[] |   | Related Plum records.
 
 
 <!-- notionvc: 74b4b284-cccc-4968-b875-9e529bae04f7 -->
+
+<hr>
+<h3><strong>Token</strong></h3>
+<p>Represents authentication tokens for users.</p>
+
+Field | Type | Attributes | Description
+-- | -- | -- | --
+id | Int | @id, @default(autoincrement()) | Primary key, auto-incremented.
+user | User | @relation(fields: [userId], references: [userId]) | Associated user.
+userId | Int |   | Foreign key to the User model.
+provider | String |   | Authentication provider (e.g., Google).
+tokenHashed | String |   | The hashed token value.
+scope | Int |   | Token scope (e.g., permissions).
+creationDate | String |   | The creation date of the token.
+
+
+<hr>
+<!-- notionvc: 400d97aa-8634-4ea7-b794-523afaa7ee9c -->
