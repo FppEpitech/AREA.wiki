@@ -11,7 +11,6 @@
 Field | Type | Attributes | Description
 -- | -- | -- | --
 userId | Int | @id, @default(autoincrement()) | Primary key, auto-incremented.
-username | String |   | The user's name.
 hashedPassword | String |   | The user's hashed password.
 mail | String | @unique | Unique email address of the user.
 tokens | Token[] |   | Associated authentication tokens.
