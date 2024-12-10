@@ -7,9 +7,9 @@ Use Cases for Webhooks
 
 Webhooks are widely used for integration between different applications or services. Here are some examples:
 
-    1. Real-time Notifications: For example, a webhook can notify Discord or another service whenever a new user registers on a site.
-    2. Data Updates: When a database or system changes, a webhook can automatically update another service.
-    3. Third-Party Integrations: A webhook can be used to send alerts or messages to Slack, Discord, or other platforms.
+1. Real-time Notifications: For example, a webhook can notify Discord or another service whenever a new user registers on a site.
+2. Data Updates: When a database or system changes, a webhook can automatically update another service.
+3. Third-Party Integrations: A webhook can be used to send alerts or messages to Slack, Discord, or other platforms.
 
 
 ***
