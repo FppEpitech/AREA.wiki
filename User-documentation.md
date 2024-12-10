@@ -29,6 +29,7 @@ This page list all your plums that you create or you're connected to. For the mo
 ![image](https://github.com/user-attachments/assets/bac2f8dc-78fb-404f-b814-e04569265c15)
 The create page allow you to create a Plum. It's composed of a trigger and action. When a trigger occured (for example it's sunday, or someone send you a message), the action is played (send a picture, listen music, etc ...).
 You have access to all actions and triggers thanks to both dropdown buttons: 
+
 ![image](https://github.com/user-attachments/assets/31002922-fceb-406f-8d68-f106825cd097)
 ![image](https://github.com/user-attachments/assets/39908c7c-53b2-4544-977c-abb0d4f59638)
 
