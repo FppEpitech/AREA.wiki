@@ -21,15 +21,11 @@ valueTemplate: {
   - `string`
   - `number`
   - `cron`
-- **check**: (Optional) A validation check for the parameter. It can be one of the following:
-  - 
-
-city
+**check**: (Optional) A validation check for the parameter. It can be one of the following:
+  - city
 
 
-  - 
-
-country
+  - country
 
 
 
