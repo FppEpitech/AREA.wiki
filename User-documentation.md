@@ -53,6 +53,10 @@ On this page, you have access to all Services, triggers and actions available on
 On the top of the explore page you have the filter area. You can search a service/trigger/action on the search bar, or filter the search thanks to the All/Services/Trigger & Actions buttons.
 ![image](https://github.com/user-attachments/assets/8a9a0bc0-b666-4b9d-8fa8-7c3217906c40)
 
+By clicking on the services cards (Spotify, Discord, etc...), it redirect you to the page of the Service.
+By clicking on the **Use it** button of a trigger/action card, it redirect you on the create page with the trigger/action selected field already filled with it.
+![image](https://github.com/user-attachments/assets/5b962301-5958-4e6a-83f0-caad87288700)
+
 ## My Plums
 This page list all your plums that you create or you're connected to. For the moment this page is not linked with the server of the application so it didn't display all informations.
 
