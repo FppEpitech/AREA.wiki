@@ -46,7 +46,7 @@ The navbar has 6 different buttons.
 - The create button: to create a new plum
 - The setting button: to logout
 
-## Explore
+## Explore page
 On this page, you have access to all Services, triggers and actions available on the application.
 ![screenshot-2025-01-18-19-31-39](https://github.com/user-attachments/assets/9144e4e1-c29d-44ec-8aae-fbfb576b77f0)
 
@@ -58,7 +58,7 @@ By clicking on the **Use it** button of a trigger/action card, it redirect you o
 
 ![image](https://github.com/user-attachments/assets/5b962301-5958-4e6a-83f0-caad87288700)
 
-## My Plums
+## My Plums page
 This page list all your plums that you created.
 
 ![screenshot-2025-01-18-20-08-24](https://github.com/user-attachments/assets/2a3695b2-8df3-44f7-9ecd-4bb64ad3eaf1)
@@ -69,6 +69,43 @@ You can filter your Plums by clicking on the Filter button and then the status o
 
 On the table, you can enable/disable your plums by clicking on the button on the **status** row. You can click on the name of your plum to join the **create** page with your plum to update it.
 
-## Services
+## Services accounts page
 The services page allow you to connect to services.
 By clicking on the **Add** button of the service you can connect your account to Plumpy. Or remove it by clicking on the trash icon.
+
+![screenshot-2025-01-18-18-59-19](https://github.com/user-attachments/assets/192efe85-e20a-415e-9c61-8d3733ec7325)
+
+
+## Service (Discord, Spotify, ...) page
+The Service page is unique for each services.
+On this page you have all triggers and actions of the service, and you can filter them with the search bar or use them with the **use it** button like the explore page.
+
+![screenshot-2025-01-18-21-54-54](https://github.com/user-attachments/assets/d41a7ca7-f703-4163-8f35-69cc623dec9a)
+
+## Create page
+This page is the more complicated one, but the most useful. You can create your plums on it.
+
+![screenshot-2025-01-18-21-57-07](https://github.com/user-attachments/assets/15f51ca9-5d1f-4f5c-a439-4185ba703f06)
+
+First add a name for your plum on this area:
+
+![image](https://github.com/user-attachments/assets/794f7143-e147-4e0b-ba8e-1afc19bdefb4)
+
+Then create your trigger and actions on the Trigger and Action card.
+For each one, you can select the service to use:
+
+![image](https://github.com/user-attachments/assets/9a34008e-13e1-4d6b-9160-abb14655c080)
+
+On the setup page that appear, you can select the type of event to trigger.
+
+![image](https://github.com/user-attachments/assets/68ed9138-fe87-4a11-9f53-7ee38a29f143)
+
+Click on the **Next: Configure** button, to continue. Now it's config time! You can configure your trigger/action as you want. Then select **Next: start**.
+
+![image](https://github.com/user-attachments/assets/71212b60-10c1-4a25-882f-ebc1d61c2ad1)
+
+Select the **create** button on the start panel to create your button. An error message can warned you with you have to log to the service used.
+After creating both trigger and action you can select the **create** button at the bottom of the page.
+It will create the Plum and ask you to continue to create or go to your Plums.
+
+I hope this Documentation helps you to understand our application. With you need help, you can create an issue on Github.
