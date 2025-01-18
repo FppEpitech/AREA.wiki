@@ -1,14 +1,34 @@
 # How to use Plumpy ?
 If you are new on Plumpy, here a little documentation to learn how to use the application.
 
+## Welcome
+The first time you start the website, you are dropped on the Welcome page.
+![screenshot-2025-01-14-14-29-23](https://github.com/user-attachments/assets/c7dc9590-bc06-4018-b67c-0c919c43ad31)
+
+## Contact
+On the top of the welcome page you access to the contact page by clicking on the **contact** button:
+![image](https://github.com/user-attachments/assets/1de4e57c-cf80-4ee8-b03c-1f5cc5bf7a23)
+Then on the contact page, you can see all members of the dev teams and join their Github accounts by clicking on their profiles.
+![screenshot-2025-01-15-09-22-36](https://github.com/user-attachments/assets/92a03c60-19bb-4e97-99d7-4f92331b7ed4)
+
 ## Login / register
-First of all, to join the application, you must create an account on the page /signup. You can enter your email address and your account password. You can also create an account thanks to your google or github accounts.
-![image](https://github.com/user-attachments/assets/530c2b90-3765-41cf-abc7-4a780874a13f)
+To join the application, you must create an account on the page /signup. To join this page click on the buttons **Register** or **Get started** on the welcome page.
+![image](https://github.com/user-attachments/assets/9226f383-3074-4d99-8202-ba10dfdd4a73)
+![image](https://github.com/user-attachments/assets/f4fd2cd9-f2c6-4a82-b88c-7efeae7f0f55)
+
+On the register page, you can type your email address and your account password. You can also create an account thanks to your google account. Then press the signup button to create your account.
+![screenshot-2025-01-18-12-26-10](https://github.com/user-attachments/assets/4ffe9029-920a-4d50-9de1-95119b273abc)
 
 
-If you already have an account to can logged in by at the /login page.
-By adding your email address and your password you join the application.
-![image](https://github.com/user-attachments/assets/09c3eaf3-133d-49c4-9f37-d6dffd834e22)
+If you already have an account you can logged in at the /login page.
+To join this page, it's the login button on the welcome page.
+![image](https://github.com/user-attachments/assets/d0e5d8da-eea1-41bd-a65f-425707b62ef9)
+
+By adding your email address and your password you join the application by pressing the login button.
+
+On each pages, you can go back to the welcome page by clicking on the Plumpy logo on the top left of the screen. Also, on the login or signup pages, you can access both pages thanks to **Sign In** or **Sign Up** buttons on the bottom of the pages.
+![image](https://github.com/user-attachments/assets/e8b8667e-33dc-40de-9016-c84522e1e82e)
+![image](https://github.com/user-attachments/assets/fa52eec0-7570-4999-9ddb-19056678eac5)
 
 ## Explore
 For the moment the /explore page is not already done. You only have access to the navbar. But in the future you will have access to all services and plums created.
