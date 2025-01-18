@@ -66,3 +66,9 @@ This page list all your plums that you created.
 You can filter your Plums by clicking on the Filter button and then the status or Services buttons. Or thanks to the search bar.
 
 ![image](https://github.com/user-attachments/assets/44236787-d702-4706-85d7-05efbfad5c12)
+
+On the table, you can enable/disable your plums by clicking on the button on the **status** row. You can click on the name of your plum to join the **create** page with your plum to update it.
+
+## Services
+The services page allow you to connect to services.
+By clicking on the **Add** button of the service you can connect your account to Plumpy. Or remove it by clicking on the trash icon.
