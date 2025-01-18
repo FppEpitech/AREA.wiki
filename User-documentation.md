@@ -31,6 +31,7 @@ By adding your email address and your password you join the application by press
 ![screenshot-2025-01-18-12-16-28](https://github.com/user-attachments/assets/e3c1b487-4ab4-4a8e-a078-d025f22a3107)
 
 On each pages, you can go back to the welcome page by clicking on the Plumpy logo on the top left of the screen. Also, on the login or signup pages, you can access both pages thanks to **Sign In** or **Sign Up** buttons on the bottom of the pages.
+
 ![image](https://github.com/user-attachments/assets/e8b8667e-33dc-40de-9016-c84522e1e82e)
 ![image](https://github.com/user-attachments/assets/fa52eec0-7570-4999-9ddb-19056678eac5)
 
