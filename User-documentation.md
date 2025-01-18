@@ -25,6 +25,7 @@ On the register page, you can type your email address and your account password.
 
 If you already have an account you can logged in at the /login page.
 To join this page, it's the login button on the welcome page.
+
 ![image](https://github.com/user-attachments/assets/d0e5d8da-eea1-41bd-a65f-425707b62ef9)
 
 By adding your email address and your password you join the application by pressing the login button.
