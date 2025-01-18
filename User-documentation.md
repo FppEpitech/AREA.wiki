@@ -55,6 +55,7 @@ On the top of the explore page you have the filter area. You can search a servic
 
 By clicking on the services cards (Spotify, Discord, etc...), it redirect you to the page of the Service.
 By clicking on the **Use it** button of a trigger/action card, it redirect you on the create page with the trigger/action selected field already filled with it.
+
 ![image](https://github.com/user-attachments/assets/5b962301-5958-4e6a-83f0-caad87288700)
 
 ## My Plums
