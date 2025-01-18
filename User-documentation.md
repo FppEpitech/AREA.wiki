@@ -59,15 +59,10 @@ By clicking on the **Use it** button of a trigger/action card, it redirect you o
 ![image](https://github.com/user-attachments/assets/5b962301-5958-4e6a-83f0-caad87288700)
 
 ## My Plums
-This page list all your plums that you create or you're connected to. For the moment this page is not linked with the server of the application so it didn't display all informations.
+This page list all your plums that you created.
 
-## Create
-![image](https://github.com/user-attachments/assets/bac2f8dc-78fb-404f-b814-e04569265c15)
-The create page allow you to create a Plum. It's composed of a trigger and action. When a trigger occured (for example it's sunday, or someone send you a message), the action is played (send a picture, listen music, etc ...).
-You have access to all actions and triggers thanks to both dropdown buttons: 
+![screenshot-2025-01-18-20-08-24](https://github.com/user-attachments/assets/2a3695b2-8df3-44f7-9ecd-4bb64ad3eaf1)
 
-![image](https://github.com/user-attachments/assets/31002922-fceb-406f-8d68-f106825cd097)
-![image](https://github.com/user-attachments/assets/39908c7c-53b2-4544-977c-abb0d4f59638)
+You can filter your Plums by clicking on the Filter button and then the status or Services buttons. Or thanks to the search bar.
 
-Then you can modify the text in areas, to enter values like the city for the weather, the person you want to send a message, etc ...
-Finally push the button create and voila, you created your first Plum.
+![image](https://github.com/user-attachments/assets/44236787-d702-4706-85d7-05efbfad5c12)
