@@ -9,6 +9,7 @@ The first time you start the website, you are dropped on the Welcome page.
 On the top of the welcome page you access to the contact page by clicking on the **contact** button:
 
 ![image](https://github.com/user-attachments/assets/1de4e57c-cf80-4ee8-b03c-1f5cc5bf7a23)
+
 Then on the contact page, you can see all members of the dev teams and join their Github accounts by clicking on their profiles.
 ![screenshot-2025-01-15-09-22-36](https://github.com/user-attachments/assets/92a03c60-19bb-4e97-99d7-4f92331b7ed4)
 
