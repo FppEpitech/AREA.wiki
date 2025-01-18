@@ -36,17 +36,22 @@ On each pages, you can go back to the welcome page by clicking on the Plumpy log
 ![image](https://github.com/user-attachments/assets/e8b8667e-33dc-40de-9016-c84522e1e82e)
 ![image](https://github.com/user-attachments/assets/fa52eec0-7570-4999-9ddb-19056678eac5)
 
-## Explore
-For the moment the /explore page is not already done. You only have access to the navbar. But in the future you will have access to all services and plums created.
-
 ## Navbar
-![image](https://github.com/user-attachments/assets/2260d1b7-2790-43a2-8b10-d5d8b0798c67)
-The navbar has 5 different buttons.
+![image](https://github.com/user-attachments/assets/87b02003-e265-4a54-97d7-f62cf60da2e1)
+The navbar has 6 different buttons.
 - The Plumpy logo: to navigate to the /explore page
 - The Explore button: do the same thing than the previous one
 - The My Plums button: navigate to the /myplums page to see all your plums that you are connected to
+- The Services button: to connect to services like Spotify, etc...
 - The create button: to create a new plum
-- The profile button: for the moment this button did nothing but you will have access to your profile in the future
+- The setting button: to logout
+
+## Explore
+On this page, you have access to all Services, triggers and actions available on the application.
+![screenshot-2025-01-18-19-31-39](https://github.com/user-attachments/assets/9144e4e1-c29d-44ec-8aae-fbfb576b77f0)
+
+On the top of the explore page you have the filter area. You can search a service/trigger/action on the search bar, or filter the search thanks to the All/Services/Trigger & Actions buttons.
+![image](https://github.com/user-attachments/assets/8a9a0bc0-b666-4b9d-8fa8-7c3217906c40)
 
 ## My Plums
 This page list all your plums that you create or you're connected to. For the moment this page is not linked with the server of the application so it didn't display all informations.
